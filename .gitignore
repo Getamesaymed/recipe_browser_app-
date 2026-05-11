@@ -1,0 +1,28 @@
+# Flutter
+.dart_tool/
+.build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+*.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Android
+/android/.gradle/
+/android/local.properties
+
+# iOS
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Podfile.lock
+
+# Windows
+windows/flutter/ephemeral/
